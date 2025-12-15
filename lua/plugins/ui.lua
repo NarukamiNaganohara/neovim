@@ -32,7 +32,6 @@ return {
 
       opts.commands = {
         all = {
-          -- options for the message history that you get with `:Noice`
           view = "split",
           opts = { enter = true, format = "details" },
           filter = {},
@@ -59,7 +58,6 @@ return {
     },
   },
 
-  -- buffer line
   {
     "akinsho/bufferline.nvim",
     event = "VeryLazy",
@@ -70,14 +68,11 @@ return {
     opts = {
       options = {
         mode = "tabs",
-        -- separator_style = "slant",
         show_buffer_close_icons = false,
         show_close_icon = false,
       },
     },
   },
-
-  -- statusline
   {
     "nvim-lualine/lualine.nvim",
     opts = function(_, opts)

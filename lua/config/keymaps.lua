@@ -1,7 +1,6 @@
 local keymap = vim.keymap
 local opts = { noremap = true, silent = true }
 
--- Do things without affecting the registers
 keymap.set("n", "x", '"_x')
 keymap.set("n", "<Leader>p", '"0p')
 keymap.set("n", "<Leader>P", '"0P')
@@ -23,7 +22,6 @@ keymap.set("n", "-", "<C-x>")
 keymap.set("n", "dw", 'vb"_d')
 
 -- Select all
---keymap.set("n", "<Leader>a", "gg<S-v>G")
 keymap.set("n", "<C-a>", "gg<S-v>G")
 
 -- Disable continuations

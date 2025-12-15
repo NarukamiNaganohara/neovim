@@ -1,5 +1,4 @@
 return {
-  -- tools
   {
     "mason-org/mason.nvim",
     opts = function(_, opts)
@@ -20,8 +19,6 @@ return {
     "neovim/nvim-lspconfig",
     opts = {
       inlay_hints = { enabled = true },
-
-      -- Your Lang Servers
       servers = {
         cssls = {},
         tailwindcss = {
@@ -85,7 +82,6 @@ return {
         },
       },
 
-      -- custom keymaps
       keys = {
         {
           "gd",
