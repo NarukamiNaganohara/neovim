@@ -21,11 +21,6 @@ return {
       inlay_hints = { enabled = true },
       servers = {
         cssls = {},
-        tailwindcss = {
-          root_dir = function(...)
-            return require("lspconfig.util").root_pattern(".git")(...)
-          end,
-        },
         tsserver = {
           root_dir = function(...)
             return require("lspconfig.util").root_pattern(".git")(...)
@@ -57,6 +52,7 @@ return {
           },
         },
         html = {},
+        svelte = {},
         yamlls = {
           settings = { yaml = { keyOrdering = false } },
         },

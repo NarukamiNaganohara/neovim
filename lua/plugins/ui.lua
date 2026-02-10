@@ -57,7 +57,6 @@ return {
       timeout = 3000,
     },
   },
-
   {
     "akinsho/bufferline.nvim",
     event = "VeryLazy",
@@ -75,26 +74,18 @@ return {
   },
   {
     "nvim-lualine/lualine.nvim",
-    opts = function(_, opts)
-      local LazyVim = require("lazyvim.util")
-      opts.sections.lualine_c[4] = {
-        LazyVim.lualine.pretty_path({
-          length = 0,
-          relative = "cwd",
-          modified_hl = "MatchParen",
-          directory_hl = "",
-          filename_hl = "Bold",
-          modified_sign = "",
-          readonly_icon = " 󰌾 ",
-        }),
-      }
-    end,
+    opts = {
+      options = {
+        theme = "auto",
+        section_separators = "",
+        component_separators = "",
+        globalstatus = true,
+      },
+    },
   },
-
   {
     "MeanderingProgrammer/render-markdown.nvim",
   },
-
   {
     "folke/snacks.nvim",
     opts = {

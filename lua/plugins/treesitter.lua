@@ -28,17 +28,17 @@ return {
         "http",
         "graphql",
       },
+      highlight = {
+        enable = true,
+      },
+      indent = { enable = true },
       query_linter = {
         enable = true,
         use_virtual_text = true,
-        lint_events = { "BufWrite", "CursorHold" },
+        lint_events = { "bufwrite", "cursorhold" },
       },
     },
-    config = function(_, opts)
-      local TS = require("nvim-treesitter")
-      TS.setup(opts)
-
-      -- MDX
+    init = function()
       vim.filetype.add({
         extension = {
           mdx = "mdx",
